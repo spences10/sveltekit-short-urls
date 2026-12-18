@@ -96,13 +96,17 @@
 			<button
 				type="button"
 				aria-pressed={sort === 'clicks'}
-				onclick={() => (sort = 'clicks')}>Most clicked</button
+				onclick={() => (sort = 'clicks')}
 			>
+				Most clicked
+			</button>
 			<button
 				type="button"
 				aria-pressed={sort === 'name'}
-				onclick={() => (sort = 'name')}>A to Z</button
+				onclick={() => (sort = 'name')}
 			>
+				A to Z
+			</button>
 		</div>
 	</div>
 
@@ -126,9 +130,9 @@
 	{/if}
 
 	<footer class="note">
-		<b title="{number.format(total_clicks)} clicks"
-			>{number_crunch(total_clicks)}</b
-		>
+		<b title="{number.format(total_clicks)} clicks">
+			{number_crunch(total_clicks)}
+		</b>
 		clicks on these links. Counts before 27 October 2026 include bots and
 		link previews; since then only people are counted.
 	</footer>

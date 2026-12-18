@@ -151,8 +151,10 @@
 					class="destination"
 					href={link.destination}
 					target="_blank"
-					rel="noopener noreferrer">{link.destination}</a
+					rel="noopener noreferrer"
 				>
+					{link.destination}
+				</a>
 			</div>
 
 			<section class="referrers">
