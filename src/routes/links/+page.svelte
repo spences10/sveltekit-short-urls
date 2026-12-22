@@ -87,8 +87,7 @@
 			/>
 		</label>
 		<div
-			class="sort"
-			class:by-name={sort === 'name'}
+			class={['sort', { 'by-name': sort === 'name' }]}
 			role="group"
 			aria-label="Sort links"
 		>

@@ -83,7 +83,7 @@
 	};
 </script>
 
-<li class="link" class:open style:--share={share}>
+<li class={['link', { open }]} style:--share={share}>
 	<button
 		type="button"
 		class="summary"
