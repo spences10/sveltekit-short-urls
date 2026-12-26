@@ -132,8 +132,8 @@
 		<b title="{number.format(total_clicks)} clicks">
 			{number_crunch(total_clicks)}
 		</b>
-		clicks on these links. Counts before 27 October 2026 include bots and
-		link previews; since then only people are counted.
+		clicks on these links. Counts before 27 October 2026 include bots
+		and link previews; since then only people are counted.
 	</footer>
 </main>
 

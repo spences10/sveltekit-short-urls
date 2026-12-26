@@ -177,7 +177,8 @@
 					</ol>
 					{#if detail.other_referrers > 0}
 						<p class="more">
-							Plus {number.format(detail.other_referrers)} from other sites.
+							Plus {number.format(detail.other_referrers)} from other
+							sites.
 						</p>
 					{/if}
 				{:else}
@@ -188,8 +189,8 @@
 			{#if detail && detail.people > 0}
 				<ul class="split">
 					<li>
-						<b>{number.format(detail.people_30_days)}</b> people in the
-						last 30 days
+						<b>{number.format(detail.people_30_days)}</b> people in
+						the last 30 days
 					</li>
 					{#if detail.bots > 0}
 						<li>
