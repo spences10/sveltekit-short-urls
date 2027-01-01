@@ -191,7 +191,7 @@ importers:
     devDependencies:
       '@fontsource-variable/overpass':
         specifier: ^6.0.0
-        version: 6.0.1
+        version: 6.0.2
       '@playwright/test':
         specifier: 1.66.1
         version: 1.66.1
@@ -267,8 +267,8 @@ packages:
   '@blazediff/core@1.10.0':
     resolution: {integrity: sha512-AOQff0zgR7cGsZL+4E7hVkmujoPUpm0J9xzWGWZj5wCjd3gmxESXAPfKyuzs93VdpQNFhHlBhfOjrcZ+XTERtQ==}
 
-  '@fontsource-variable/overpass@6.0.1':
-    resolution: {integrity: sha512-sjei0Kxlg7nYrAG/U6xpIMAlDzVMK3+lhszmNDREHX2LN38u/v3tbcydz/Jtdywfd+FUp7iGlzvXYpFnPBYEQw==}
+  '@fontsource-variable/overpass@6.0.2':
+    resolution: {integrity: sha512-V5ONyycHkeiC7CNfNcwSgjhVP3FXiMSEu9x+mI8bRKkH5SE/fDh2tBpK5wx8vtgyw94ZnkWZ4ZWlh5I1+nGsow==}
 
   '@jridgewell/gen-mapping@0.3.12':
     resolution: {integrity: sha512-OuLGC46TjB5BbN1dH8JULVVZY4WTdkF7tV9Ys6wLL1rubZnCMstOhNHueU5bLCrnRuDhKPDM4g6sw4Bel5Gzqg==}
@@ -1589,7 +1589,7 @@ snapshots:
 
   '@blazediff/core@1.10.0': {}
 
-  '@fontsource-variable/overpass@6.0.1': {}
+  '@fontsource-variable/overpass@6.0.2': {}
 
   '@jridgewell/gen-mapping@0.3.12':
     dependencies:
